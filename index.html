@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Semantyczny Układ 28 - Prosty</title>
+    <style>
+        body {
+            margin: 0 auto; 
+            padding: 0;
+            width: 600px;
+            height: 600px; 
+            box-sizing: border-box; 
+            display: flex;
+            flex-direction: column;
+        }
+        
+        main, footer {
+            border: 1px solid black; 
+            width: 600px;
+            box-sizing: border-box;
+            flex-shrink: 0;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+
+        main {
+            height: 400px; 
+            display: flex; 
+            flex-direction: column; 
+            padding: 10px;
+        }
+
+        footer {
+            height: 100px; 
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-top: 1px solid black;
+        }
+        
+        main h4 {
+            width: 100%;
+            height: 30px;
+            text-align: left;
+            margin: 0 0 5px 0;
+            padding-left: 5px;
+        }
+
+        article {
+            width: 100%;
+            height: 100%; 
+            border: 1px solid black;
+            display: flex;
+            flex-direction: row;
+            margin-bottom: 5px;
+        }
+
+        aside {
+            width: 40%;
+            height: 100%;
+            border-right: 1px solid black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-weight: bold;
+        }
+
+        .prawa-kolumna {
+            width: 60%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            margin: 0;
+            padding: 0;
+            border: none;
+        }
+
+        .prawa-kolumna section {
+            width: 100%;
+            height: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-weight: bold;
+            border-bottom: 1px solid black;
+        }
+
+        h1, h3, h4, p {
+            margin: 0;
+            font-weight: normal; 
+            font-size: 16px; 
+        }
+
+    </style>
+</head>
+<body>
+    <B><P>INF.03-11-25.06-SG</P></B>
+
+    <main>
+        <h4>Blok główny</h4>
+        
+        <article>
+            <aside>
+                Blok boczny
+            </aside>
+
+            <section class="prawa-kolumna">
+                <section>
+                    Sekcja 1
+                </section>
+                <section class="ostatni">
+                    Sekcja 2
+                </section>
+            </section>
+        </article>
+    </main>
+
+    <footer>
+        <p>Blok stopki</p>
+    </footer>
+
+</body>
+</html>
